@@ -7,4 +7,9 @@
 2. [Get your Token](https://github.com/allmonty/django-desafio/wiki/Get-your-Token)
 3. [Register one or more credit cards](https://github.com/allmonty/django-desafio/wiki/Creating-CreditCard)
 4. [Define the limit of credit for your wallet](https://github.com/allmonty/django-desafio/wiki/Defining-the-limit-for-your-wallet)
-5. Make a purchase
+5. [Make a purchase](https://github.com/allmonty/django-desafio/wiki/Make-a-purchase)
+
+To retrieve informastions yout get use GET in the follow endpoints:
+* 'credit-cards/'
+* 'credit-cards/{{YOUR_CREDIT_CARD_NUMBER}}' _(to retrieve info of a specific card)_
+* 'wallets/'
