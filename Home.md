@@ -11,7 +11,8 @@
 
 ***
 
-To retrieve informations yout get use GET in the follow endpoints:
+To retrieve informations use GET in the follow endpoints:
 * 'credit-cards/'
 * 'credit-cards/{{YOUR_CREDIT_CARD_NUMBER}}' _(to retrieve info of a specific card)_
 * 'wallets/'
+_You must have your token placed in the POST header_
