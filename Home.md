@@ -4,7 +4,7 @@
 
 # Using the API
 1. [Create a wallet](https://github.com/allmonty/django-desafio/wiki/Creating-Wallet)
-2. Get your Token
+2. [Get your Token](https://github.com/allmonty/django-desafio/wiki/Get-your-Token)
 3. [Register one or more credit cards](https://github.com/allmonty/django-desafio/wiki/Creating-CreditCard)
 4. Define the limit of credit for your wallet
 5. Make a purchase
