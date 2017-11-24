@@ -1,4 +1,4 @@
-# Creating Wallet
+*Creating Wallet:*
 
 To create your wallet you must POST yout infos to the api "^api/wallets/"
 
