@@ -1,6 +1,17 @@
+# Creating Wallet
+
+To create your wallet you must POST yout infos to the api "^api/wallets/"
+
+> heroku link as example: https://immense-savannah-15507.herokuapp.com/api/wallets/
+
+The JSON you must send:
+
 `
-{
-   'owner_email':'teste@mailinator.com',
-   'owner_name':'Test Person Name'
-}
+   {
+    "username" : "exampleman",
+    "password" : "example123",
+    "email" : "exampleman@mailinator.com",
+    "first_name" : "example",
+    "last_name" : "man"
+   }
 `
