@@ -1,1 +1,10 @@
-Welcome to the django-desafio wiki!
+# About
+### This project was made as an awnser to this [this challenge](https://github.com/allmonty/django-desafio/blob/master/Multi-Credit%20Card%20Challenge.pdf)
+## You can find the API running in [Heroku](https://immense-savannah-15507.herokuapp.com)
+
+# Using the API
+1. Create a wallet
+2. Get your Token
+3. Register one or more credit cards
+4. Define the limit of credit for your wallet
+5. Make a purchase
