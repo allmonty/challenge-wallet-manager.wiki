@@ -1,6 +1,6 @@
 # Creating Wallet:
 
-To create your wallet you must POST yout infos to the api "^api/wallets/"
+To create your wallet you must POST your infos to the api "^api/wallets/"
 
 > heroku link as example: https://immense-savannah-15507.herokuapp.com/api/wallets/
 
